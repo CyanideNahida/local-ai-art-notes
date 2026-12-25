@@ -1,9 +1,9 @@
-# Study Notes
+# Local AI Art Notes
 
-个人折腾与学习备忘录，用来随手归档之后要学或要复用的技术路线、选型笔记和工作流逻辑。
+本地 AI 绘图工作流、模型分工、显卡选型与 ComfyUI 上手备忘录。
 
 ## 目录
 
 | 主题 | 文档 | 状态 |
 | :--- | :--- | :--- |
-| 本地 AI 绘图 | [Krea 2 + Anima 本地生图与换机学习笔记](./ai-art/krea2-anima-workflow.md) | 思路已整理，待换新电脑后真机实测 |
+| Krea 2 + Anima 管线 | [Krea 2 + Anima 本地生图与换机学习笔记](./ai-art/krea2-anima-workflow.md) | 思路已整理，待换新电脑后真机实测 |
